@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="SnakeNLadder" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.subex.Main" />
+    <module name="java-games" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Unit-test" type="JUnit" factoryName="JUnit">
+    <module name="java-games" />
+    <option name="PACKAGE_NAME" value="com.subex.cli.input" />
+    <option name="MAIN_CLASS_NAME" value="com.subex.cli.input.CommandLineInputTest" />
+    <option name="METHOD_NAME" value="" />
+    <option name="TEST_OBJECT" value="class" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
